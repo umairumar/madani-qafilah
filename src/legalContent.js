@@ -1,18 +1,18 @@
 /** Last updated — shown on legal pages */
 export const LEGAL_LAST_UPDATED = "25 June 2026";
 
-export const APP_NAME = "Madani Qafilah Companion";
+export const APP_NAME = "Qafila Companion";
 export const CONTACT_URL = "https://github.com/umairumar/madani-qafilah/issues";
 
 export const privacyPolicy = {
   title: "Privacy Policy",
   intro:
-    "This Privacy Policy explains how the Madani Qafilah Companion web application (“the App”) handles information when you use it. The App is designed to work primarily offline and stores data on your own device.",
+    "This Privacy Policy explains how the Qafila Companion web application (“the App”) handles information when you use it. The App is designed to work primarily offline and stores data on your own device.",
   sections: [
     {
       heading: "1. Who we are",
       paragraphs: [
-        "The App is an independent companion tool for Madani Qafilah travellers, based on published Dawat-e-Islami study material. It is not an official product of Dawat-e-Islami.",
+        "The App is an independent companion tool for Qafila travellers, based on published Dawat-e-Islami study material. It is not an official product of Dawat-e-Islami.",
         "For privacy questions, contact us via the GitHub repository issues page linked at the bottom of this policy.",
       ],
     },
@@ -108,12 +108,12 @@ export const privacyPolicy = {
 export const termsAndConditions = {
   title: "Terms and Conditions",
   intro:
-    "Please read these Terms and Conditions (“Terms”) before using the Madani Qafilah Companion web application (“the App”). By accessing or using the App, you agree to these Terms.",
+    "Please read these Terms and Conditions (“Terms”) before using the Qafila Companion web application (“the App”). By accessing or using the App, you agree to these Terms.",
   sections: [
     {
       heading: "1. About the App",
       paragraphs: [
-        "The App is a free companion tool to help Madani Qafilah travellers follow daily schedules, sunnah and du'a learning, expense tracking, and trip reporting. Content is derived from “Path to Piety” (Nayk Bannay aur Bananay kay Tareeqay) and related Dawat-e-Islami publications.",
+        "The App is a free companion tool to help Qafila travellers follow daily schedules, sunnah and du'a learning, expense tracking, and trip reporting. Content is derived from “Path to Piety” (Nayk Bannay aur Bananay kay Tareeqay) and related Dawat-e-Islami publications.",
         "The App is provided independently and is not an official website, app, or service of Dawat-e-Islami, Majlis Madani Qafilah, or Al-Madina-tul-'Ilmiyyah unless expressly stated otherwise by those organisations.",
       ],
     },

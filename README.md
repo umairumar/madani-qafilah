@@ -1,6 +1,6 @@
-# 🕌 Madani Qafilah Companion
+# 🕌 Qafila Companion
 
-A mobile-first companion app for travellers of **Madani Qafilah** (Dawat-e-Islami), based on the book **"Path to Piety"** (Nayk Bannay aur Bananay kay Tareeqay).
+A mobile-first companion app for travellers of **Qafila** (Dawat-e-Islami), based on the book **"Path to Piety"** (Nayk Bannay aur Bananay kay Tareeqay).
 
 ## Features
 

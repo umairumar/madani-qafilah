@@ -340,7 +340,7 @@ export default function App() {
           <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
             <span style={{ fontSize: 26 }}>🕌</span>
             <div style={{ flex: 1 }}>
-              <div style={{ fontSize: 17, fontWeight: 700, color: "#d4af7a" }}>Madani Qafilah</div>
+              <div style={{ fontSize: 17, fontWeight: 700, color: "#d4af7a" }}>Qafila</div>
               <div style={{ fontSize: 10, color: "#8899aa", letterSpacing: 1, textTransform: "uppercase" }}>Path to Piety Companion</div>
             </div>
             {isSignedIn ? (

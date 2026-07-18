@@ -102,7 +102,7 @@ export function generateExpensesPdf({
   doc.setFontSize(22);
   doc.setTextColor(...COLORS.white);
   doc.setFont("helvetica", "bold");
-  doc.text("Madani Qafilah", margin, 26);
+  doc.text("Qafila", margin, 26);
 
   doc.setFontSize(11);
   doc.setTextColor(...COLORS.gold);
@@ -272,6 +272,6 @@ export function generateExpensesPdf({
   drawFooter(doc, margin, pageW);
 
   const slug = slugify(journey.toCity || journey.fromCity);
-  const filename = `madani-qafilah-expenses-${slug}-${new Date().toISOString().split("T")[0]}.pdf`;
+  const filename = `qafila-expenses-${slug}-${new Date().toISOString().split("T")[0]}.pdf`;
   doc.save(filename);
 }

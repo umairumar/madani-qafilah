@@ -1,13 +1,13 @@
 #!/bin/bash
 set -e
 
-echo "🕌 Madani Qafilah — GitHub + Vercel Deploy Script"
+echo "🕌 Qafila — GitHub + Vercel Deploy Script"
 echo "=================================================="
 echo ""
 
 # ── CONFIG ──────────────────────────────────────────
 REPO_NAME="madani-qafilah"
-REPO_DESC="Madani Qafilah Companion App — Daily schedule, Bayanaat, Duas & Sunnahs based on Path to Piety by Dawat-e-Islami"
+REPO_DESC="Qafila Companion App — Daily schedule, Bayanaat, Duas & Sunnahs based on Path to Piety by Dawat-e-Islami"
 # ────────────────────────────────────────────────────
 
 # Check requirements
@@ -64,7 +64,7 @@ git remote remove origin 2>/dev/null || true
 git remote add origin "$REMOTE_URL"
 
 git add .
-git diff --cached --quiet || git commit -m "🕌 Madani Qafilah Companion App — Path to Piety"
+git diff --cached --quiet || git commit -m "🕌 Qafila Companion App — Path to Piety"
 
 git push -u origin main --force
 echo "✅ Code pushed: https://github.com/$GH_USER/$REPO_NAME"

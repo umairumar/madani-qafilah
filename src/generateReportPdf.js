@@ -184,7 +184,7 @@ export function generateReportPdf({
   doc.setFontSize(18);
   doc.setTextColor(26, 10, 48);
   doc.setFont("helvetica", "bold");
-  doc.text("Madani Qafilah Report", 14, y);
+  doc.text("Qafila Report", 14, y);
   y += 8;
 
   doc.setFontSize(10);
@@ -441,6 +441,6 @@ export function generateReportPdf({
     pageHeight - 10
   );
 
-  const filename = `madani-qafilah-report-${slugify(journey.toCity)}-${journey.startDate || "trip"}.pdf`;
+  const filename = `qafila-report-${slugify(journey.toCity)}-${journey.startDate || "trip"}.pdf`;
   doc.save(filename);
 }

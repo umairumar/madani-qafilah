@@ -81,7 +81,7 @@ export function generateJourneyPdf({ journey, brothers = [], qafilaType, selecte
   doc.setFontSize(22);
   doc.setTextColor(...COLORS.white);
   doc.setFont("helvetica", "bold");
-  doc.text("Madani Qafilah", margin, 26);
+  doc.text("Qafila", margin, 26);
 
   doc.setFontSize(11);
   doc.setTextColor(...COLORS.gold);
@@ -265,6 +265,6 @@ export function generateJourneyPdf({ journey, brothers = [], qafilaType, selecte
   doc.setFont("helvetica", "normal");
   doc.text(`Generated ${formatDateShort(new Date().toISOString().split("T")[0])}`, margin, pageH - 7);
 
-  const filename = `madani-qafilah-journey-${slugify(journey.toCity)}-${journey.startDate || "trip"}.pdf`;
+  const filename = `qafila-journey-${slugify(journey.toCity)}-${journey.startDate || "trip"}.pdf`;
   doc.save(filename);
 }
